@@ -28,6 +28,7 @@
 
     <!-- Custom Styles -->
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/css/booking.css">
 
     <!-- SEO Meta Tags -->
     <meta name="description"
@@ -208,6 +209,62 @@
                     <p class="text-xl text-white/90 max-w-2xl mx-auto">
                         Ready to make your brand unforgettable? Let's start the conversation.
                     </p>
+                    <button type="button" data-book
+                        class="btn-primary mt-8 inline-flex items-center gap-2 shadow-lg hover:-translate-y-0.5 cursor-pointer">
+                        Book Our Services
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Book a Session Section -->
+        <section id="book-section" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 md:px-8">
+                <div class="relative max-w-5xl mx-auto rounded-3xl overflow-hidden bg-red text-white shadow-2xl">
+                    <div class="absolute inset-0 bg-cover bg-center opacity-30"
+                        style="background-image: url('https://res.cloudinary.com/dja3u7oha/image/upload/w_1200,f_auto,q_auto/v1767719799/hero-image_h8u9vj.jpg');">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-red via-red/85 to-red/40"></div>
+
+                    <div class="relative grid md:grid-cols-5 gap-10 p-8 md:p-14 items-center">
+                        <div class="md:col-span-3">
+                            <p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/80 mb-4">Book a session</p>
+                            <h2 class="text-3xl md:text-5xl font-bold uppercase tracking-tight mb-5">
+                                Got a shoot in mind?
+                            </h2>
+                            <p class="text-lg text-white/90 mb-8 max-w-xl">
+                                Tell us what you need in under 2 minutes — headshots, events, graduations, products,
+                                documentaries and more. Our team will reach out to you with availability and a quote.
+                            </p>
+                            <button type="button" data-book
+                                class="inline-flex items-center gap-2 bg-white text-red font-bold rounded-full px-8 py-3 min-h-[44px] shadow-lg hover:bg-ink hover:text-white transition-colors cursor-pointer">
+                                Start Your Booking
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                    aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <ol class="md:col-span-2 space-y-4">
+                            <li class="flex items-center gap-4 bg-white/10 backdrop-blur rounded-2xl p-4">
+                                <span class="w-10 h-10 shrink-0 rounded-full bg-white text-red font-bold grid place-items-center">1</span>
+                                <span><strong class="block">Pick your service</strong><span class="text-sm text-white/80">Photography, design, web & more</span></span>
+                            </li>
+                            <li class="flex items-center gap-4 bg-white/10 backdrop-blur rounded-2xl p-4">
+                                <span class="w-10 h-10 shrink-0 rounded-full bg-white text-red font-bold grid place-items-center">2</span>
+                                <span><strong class="block">Share the details</strong><span class="text-sm text-white/80">Date, location, budget, vision</span></span>
+                            </li>
+                            <li class="flex items-center gap-4 bg-white/10 backdrop-blur rounded-2xl p-4">
+                                <span class="w-10 h-10 shrink-0 rounded-full bg-white text-red font-bold grid place-items-center">3</span>
+                                <span><strong class="block">We get in touch</strong><span class="text-sm text-white/80">Our team will reach out to you</span></span>
+                            </li>
+                        </ol>
+                    </div>
                 </div>
             </div>
         </section>
@@ -325,6 +382,7 @@
     </footer>
     <!-- Local JS (relative path) -->
     <script src="/js/script.js" defer></script>
+    <script src="/js/booking.js" defer></script>
 </body>
 
 </html>
